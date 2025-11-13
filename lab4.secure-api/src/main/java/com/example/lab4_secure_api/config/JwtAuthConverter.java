@@ -1,4 +1,4 @@
-package com.example.lab4_secure_api.confiiig;
+package com.example.lab4_secure_api.config;
 
 import org.springframework.core.convert.converter.Converter;
 import org.springframework.security.authentication.AbstractAuthenticationToken;
